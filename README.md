@@ -18,13 +18,13 @@ I enjoy working on complex engineering problems, designing systems that scale, a
 |---|---|---|
 | **[Blended](https://www.get-blended.com)** | AI school operating system: SIS, LMS, fees, admissions CRM and communication, with AI agents for school staff | Backend and architecture. API design, tenant isolation between schools |
 | **[AIO](https://aioapp.com)** | All-in-one restaurant platform: ordering and payments, marketing, staff, inventory, analytics | Full stack in NestJS and Next.js, Postgres schemas, multi-tenancy |
-| **Atrios** | Cloud DNS security: DDoS protection, DNS filtering and threat control for distributed enterprises | Led the backend team. Deployed and configured dnsdist with Knot resolvers, built the ClickHouse analytics on DNS logs |
+| **[Atrios](https://atrios.io)** | Cloud DNS security: DDoS protection, DNS filtering and threat control for distributed enterprises | Led the backend team. Deployed and configured dnsdist with Knot resolvers, built the ClickHouse analytics on DNS logs |
 | **Matador** | Lawful interception platform for telcos and ISPs (provisioning, mediation, handover) | Led backend. Node, Go and Python services handling billions of records per day |
 | **Quantum BI** | Usage and trend analytics for telecom operators to help them design packages | Led backend. Node APIs plus Go ingestion jobs on ClickHouse |
 | **Vortex** | Inter-carrier settlement and CDR reconciliation for telcos | Led the project. Pulled data from multiple SFTP sources, reconciled it and built the reporting |
 | **Genesis** | Big data as a service, TB to PB scale | Near real-time ingestion and extraction on ClickHouse |
-| **Propdispatch** | Multi-tenant platform for tracking sand jobs and loads in real time | Backend work, GCP cloud functions, a 100+ table Postgres schema |
-| **Falaya** | Real estate marketplace, from listing a property to closing with digital paperwork | Led the web and mobile team, full stack work, AWS deployments |
+| **[Propdispatch](https://www.propdispatch.com)** | Multi-tenant platform for tracking sand jobs and loads in real time | Backend work, GCP cloud functions, a 100+ table Postgres schema |
+| **[Falaya](https://falaya.com)** | Real estate marketplace, from listing a property to closing with digital paperwork | Led the web and mobile team, full stack work, AWS deployments |
 
 ### Tools I use
 

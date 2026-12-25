@@ -32,8 +32,8 @@ I enjoy working on complex engineering problems, designing systems that scale, a
 - **Backend:** Node.js, NestJS, Express, GraphQL, WebSockets, SSE
 - **Data & messaging:** PostgreSQL, ClickHouse, MongoDB, Redis, BigQuery, Firebase, Kafka, BullMQ
 - **Frontend & mobile:** React, Next.js, Angular, React Native
-- **Infra:** Docker, Kubernetes, AWS, GCP, Nginx, Jenkins, Nx
-- **DNS:** dnsdist, PowerDNS, Knot DNS
+- **Infra & tooling:** Docker, Kubernetes, AWS, GCP, Nginx, Jenkins, Nx
+- **DNS:** PowerDNS, Knot DNS
 
 ### Elsewhere
 

@@ -1,6 +1,6 @@
-# Senior Software Engineer | Backend & Systems Architecture
+# Senior Full Stack Engineer | Node.js · NestJS · PostgreSQL · MongoDB · Kafka · React
 
-I'm a Senior Software Engineer based in Islamabad, Pakistan, with 9+ years of experience building software systems, primarily focused on backend engineering, distributed systems, data infrastructure, and system architecture.
+I'm a Senior Full Stack Engineer based in Islamabad, Pakistan, with 9+ years of experience building software systems end to end, with a deep focus on backend engineering, distributed systems, data infrastructure, and system architecture.
 
 Currently, I'm a Full Stack Engineer at **Blended**, where I focus primarily on backend development, system design, and architecture. I work with Node.js, NestJS, Express, and PostgreSQL to build scalable APIs, design robust data models, and develop reliable backend services.
 
@@ -11,6 +11,11 @@ Previously, I worked extensively in data engineering and backend development, bu
 I'm also actively integrating AI coding agents into my engineering workflow, using them for code generation, reviews, debugging, and accelerating development. This allows me to spend more time on higher-level engineering decisions, system design, and architecture.
 
 I enjoy working on complex engineering problems, designing systems that scale, and turning challenging technical requirements into reliable software.
+
+### How I work
+
+- **Practices:** Domain-Driven Design, TDD, Extreme Programming, railway-oriented workflows, and design patterns where they earn their place (Specification, Strategy, Observer, Factory, Repository, Outbox).
+- **With AI agents:** the standards live in the repo, not in reviewers' heads. A shared `AGENTS.md` and 29 on-demand skills, acceptance examples I confirm before any code is written, automated checks on every commit, push and PR, and AI review on pull requests. Agents implement; I own the design and the result.
 
 ### Projects
 
@@ -32,7 +37,8 @@ I enjoy working on complex engineering problems, designing systems that scale, a
 - **Backend:** Node.js, NestJS, Express, GraphQL, WebSockets, SSE
 - **Data & messaging:** PostgreSQL, ClickHouse, MongoDB, Redis, BigQuery, Firebase, Kafka, BullMQ
 - **Frontend & mobile:** React, Next.js, Angular, React Native
-- **Infra & tooling:** Docker, Kubernetes, AWS, GCP, Nginx, Jenkins, Nx
+- **Infra & tooling:** Docker, Kubernetes, AWS, GCP, Nginx, Jenkins, Nx, Turborepo, SonarCloud, Sentry
+- **AI tooling:** Claude Code, OpenCode, Cursor, MCP
 - **DNS:** PowerDNS, Knot DNS
 
 ### Elsewhere

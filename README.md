@@ -2,7 +2,7 @@
 
 I'm a Senior Full Stack Engineer in Islamabad with 9+ years of building software end to end, mostly on the backend: distributed systems, data infrastructure and architecture.
 
-At **Blended** I work on backend and system design with Node.js, Express, GraphQL and PostgreSQL. I've designed multi-tenant architectures, background processing with BullMQ, event-driven systems with Kafka, and real-time features over WebSockets and SSE. I care most about data models and decisions that hold up as a product grows.
+I'm currently a Full Stack Engineer at **Blended**, focused on backend and system design. Over the years I've worked across Node.js, NestJS, Express, GraphQL, PostgreSQL and MongoDB, designed multi-tenant architectures, and built background processing with BullMQ, event-driven systems with Kafka, and real-time features over WebSockets and SSE. I care most about data models and decisions that hold up as a product grows.
 
 Before that I led backend teams on telecom and DNS security products, with pipelines ingesting and querying **2B+ rows a day in ClickHouse**.
 

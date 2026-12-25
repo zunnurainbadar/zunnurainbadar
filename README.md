@@ -15,7 +15,7 @@ I enjoy working on complex engineering problems, designing systems that scale, a
 ### How I work
 
 - **Practices:** Domain-Driven Design, TDD, Extreme Programming, railway-oriented workflows, and design patterns where they earn their place (Specification, Strategy, Observer, Factory, Repository, Outbox).
-- **With AI agents:** the standards live in the repo, not in reviewers' heads. A shared `AGENTS.md` and on-demand skills, acceptance examples I confirm before any code is written, automated checks on every commit, push and PR, and AI review on pull requests. Agents implement; I own the design and the result.
+- **With AI agents:** the standards live in the repo, not in reviewers' heads. A shared `AGENTS.md` and on-demand skills, acceptance examples I confirm before any code is written, automated checks on every commit, push and PR, fast feedback loops (related tests on commit, a 500 ms unit-test budget, Turborepo caching, live `/preview` environments), and AI review on pull requests. Agents implement; I own the design and the result.
 
 ### Projects
 

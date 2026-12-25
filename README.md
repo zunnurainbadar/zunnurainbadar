@@ -1,16 +1,12 @@
 # Senior Full Stack Engineer | Node.js · NestJS · PostgreSQL · MongoDB · Kafka · React
 
-I'm a Senior Full Stack Engineer based in Islamabad, Pakistan, with 9+ years of experience building software systems end to end, with a deep focus on backend engineering, distributed systems, data infrastructure, and system architecture.
+I'm a Senior Full Stack Engineer in Islamabad with 9+ years of building software end to end, mostly on the backend: distributed systems, data infrastructure and architecture.
 
-Currently, I'm a Full Stack Engineer at **Blended**, where I focus primarily on backend development, system design, and architecture. I work with Node.js, NestJS, Express, and PostgreSQL to build scalable APIs, design robust data models, and develop reliable backend services.
+At **Blended** I work on backend and system design with Node.js, Express, GraphQL and PostgreSQL. I've designed multi-tenant architectures, background processing with BullMQ, event-driven systems with Kafka, and real-time features over WebSockets and SSE. I care most about data models and decisions that hold up as a product grows.
 
-My experience spans designing multi-tenant architectures, building asynchronous processing systems with BullMQ, implementing event-driven architectures with Kafka, and developing real-time communication systems using WebSockets and Server-Sent Events (SSE). I place particular emphasis on data modeling, system reliability, scalability, and making architectural decisions that hold up as products evolve.
+Before that I led backend teams on telecom and DNS security products, with pipelines ingesting and querying **2B+ rows a day in ClickHouse**.
 
-Previously, I worked extensively in data engineering and backend development, building systems that ingested and queried **2B+ rows of data per day using ClickHouse** for telecom and DNS security products. Alongside hands-on engineering, I led backend teams responsible for designing and delivering these systems.
-
-I'm also actively integrating AI coding agents into my engineering workflow, using them for code generation, reviews, debugging, and accelerating development. This allows me to spend more time on higher-level engineering decisions, system design, and architecture.
-
-I enjoy working on complex engineering problems, designing systems that scale, and turning challenging technical requirements into reliable software.
+Today most of my code is written by AI agents working inside rules, tests and checks I set up, which leaves my time for design and architecture.
 
 ### How I work
 

@@ -1,12 +1,24 @@
 ## Zunnurain Badar
 
-Senior software engineer based in Islamabad. I've spent the last 8+ years building backends, data pipelines and the occasional mobile app, mostly for telecom, security and real estate products.
+Senior software engineer based in Islamabad. I've been building software since 2017, mostly backends: APIs, databases, data pipelines and the infrastructure they run on. These days I'm a full stack engineer at Blended, where most of my time goes into backend work and architecture.
 
-A lot of my work has been on the data side: ingesting and querying billions of rows a day in ClickHouse, keeping the pipelines fast, and building the APIs and dashboards on top. I also lead teams and handle deployments when needed.
+On the backend I usually work with NestJS or Express on Postgres. That means designing schemas, building multi-tenant systems where each client's data stays isolated, running background jobs with BullMQ, streaming with Kafka, and handling real-time updates over WebSockets or SSE. I care about getting the data model right early, because everything else gets easier after that.
 
-Right now I'm spending time on Go, Kubernetes and Kafka, and reading a lot about system design.
+Before that I spent a few years on the data side, ingesting and querying 2B+ rows a day in ClickHouse for telecom and DNS security products, and leading the backend teams that built them.
 
-### Some things I've worked on
+I also use AI coding agents a lot in my day-to-day work, for writing and reviewing code, and I spend more of my own time on design and architecture now.
+
+### Experience
+
+| | Role | What I did |
+|---|---|---|
+| **Blended** <br><sub>Aug 2024 – now</sub> | Full Stack Engineer | Backend and architecture for a multi-tenant LMS used by schools. Express and GraphQL APIs, Redis, tenant isolation and access scoping. I lean on AI agents for a lot of the day-to-day implementation and review |
+| **AIO** <br><sub>Sep 2023 – Aug 2024</sub> | Full Stack Developer | NestJS and Next.js apps, Postgres schema design, multi-tenancy with per-client data isolation |
+| **IotaScale / TechAvenue** <br><sub>Jul 2021 – Sep 2023</sub> | Senior Software Engineer, Team Lead | Architecture and system design for DNS security and telecom data products. Node APIs, Go and Python pipelines at 2B+ rows/day, Kafka |
+| **Micromerger** <br><sub>Mar 2018 – Jul 2021</sub> | Software Engineer | NestJS/Express and CodeIgniter APIs, Angular and React frontends, AWS deployments, Postgres, MongoDB, BigQuery, Pub/Sub and MQTT ingestion |
+| **Hybridlogics** <br><sub>Jun 2017 – Mar 2018</sub> | Full Stack Engineer | REST APIs with Express, Sails and LoopBack on MongoDB |
+
+### Projects
 
 | Project | What it is | My part |
 |---|---|---|
@@ -20,11 +32,12 @@ Right now I'm spending time on Go, Kubernetes and Kafka, and reading a lot about
 
 ### Tools I use
 
-- **Languages:** TypeScript, JavaScript, Go, Python, PHP
-- **Backend:** Node.js, NestJS, Express, GraphQL, Flask
-- **Frontend & mobile:** React, Next.js, Angular, Tailwind, React Native, Ionic
-- **Data:** ClickHouse, BigQuery, PostgreSQL, MySQL, MongoDB, Redis, Firebase
-- **Infra:** AWS, GCP, Docker, Kubernetes, Jenkins
+- **Languages:** TypeScript, JavaScript, Go, Python
+- **Backend:** Node.js, NestJS, Express, GraphQL, WebSockets, SSE
+- **Data & messaging:** PostgreSQL, ClickHouse, MongoDB, Redis, BigQuery, Firebase, Kafka, BullMQ
+- **Frontend & mobile:** React, Next.js, Angular, React Native
+- **Infra:** Docker, Kubernetes, AWS, GCP, Nginx, Jenkins, Nx
+- **DNS:** dnsdist, PowerDNS, Knot DNS
 
 ### Elsewhere
 

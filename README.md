@@ -1,22 +1,16 @@
-## Zunnurain Badar
+# Senior Software Engineer | Backend & Systems Architecture
 
-Senior software engineer based in Islamabad. I've been building software since 2017, mostly backends: APIs, databases, data pipelines and the infrastructure they run on. These days I'm a full stack engineer at Blended, where most of my time goes into backend work and architecture.
+I'm a Senior Software Engineer based in Islamabad, Pakistan, with 9+ years of experience building software systems, primarily focused on backend engineering, distributed systems, data infrastructure, and system architecture.
 
-On the backend I usually work with NestJS or Express on Postgres. That means designing schemas, building multi-tenant systems where each client's data stays isolated, running background jobs with BullMQ, streaming with Kafka, and handling real-time updates over WebSockets or SSE. I care about getting the data model right early, because everything else gets easier after that.
+Currently, I'm a Full Stack Engineer at **Blended**, where I focus primarily on backend development, system design, and architecture. I work with Node.js, NestJS, Express, and PostgreSQL to build scalable APIs, design robust data models, and develop reliable backend services.
 
-Before that I spent a few years on the data side, ingesting and querying 2B+ rows a day in ClickHouse for telecom and DNS security products, and leading the backend teams that built them.
+My experience spans designing multi-tenant architectures, building asynchronous processing systems with BullMQ, implementing event-driven architectures with Kafka, and developing real-time communication systems using WebSockets and Server-Sent Events (SSE). I place particular emphasis on data modeling, system reliability, scalability, and making architectural decisions that hold up as products evolve.
 
-I also use AI coding agents a lot in my day-to-day work, for writing and reviewing code, and I spend more of my own time on design and architecture now.
+Previously, I worked extensively in data engineering and backend development, building systems that ingested and queried **2B+ rows of data per day using ClickHouse** for telecom and DNS security products. Alongside hands-on engineering, I led backend teams responsible for designing and delivering these systems.
 
-### Experience
+I'm also actively integrating AI coding agents into my engineering workflow, using them for code generation, reviews, debugging, and accelerating development. This allows me to spend more time on higher-level engineering decisions, system design, and architecture.
 
-| | Role | What I did |
-|---|---|---|
-| **Blended** <br><sub>Aug 2024 – now</sub> | Full Stack Engineer | Backend and architecture for a multi-tenant school platform (SIS, LMS, admissions, fees). Express and GraphQL APIs, Redis, tenant isolation and access scoping. I lean on AI agents for a lot of the day-to-day implementation and review |
-| **AIO** <br><sub>Sep 2023 – Aug 2024</sub> | Full Stack Developer | NestJS and Next.js apps for a restaurant platform, Postgres schema design, multi-tenancy with per-restaurant data isolation |
-| **IotaScale / TechAvenue** <br><sub>Jul 2021 – Sep 2023</sub> | Senior Software Engineer, Team Lead | Architecture and system design for DNS security and telecom data products. Node APIs, Go and Python pipelines at 2B+ rows/day, Kafka |
-| **Micromerger** <br><sub>Mar 2018 – Jul 2021</sub> | Software Engineer | NestJS/Express and CodeIgniter APIs, Angular and React frontends, AWS deployments, Postgres, MongoDB, BigQuery, Pub/Sub and MQTT ingestion |
-| **Hybridlogics** <br><sub>Jun 2017 – Mar 2018</sub> | Full Stack Engineer | REST APIs with Express, Sails and LoopBack on MongoDB |
+I enjoy working on complex engineering problems, designing systems that scale, and turning challenging technical requirements into reliable software.
 
 ### Projects
 
